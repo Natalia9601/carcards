@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  background-color: hsl(0, 0%, 95%);
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.cards {
+  display: flex;
+  width: min(100%, 920px);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 45px 40px;
+}
+
+.sedans {
+  background-color: hsl(31, 100%, 50%);
+}
+
+.suvs {
+  background-color: hsl(184, 54%, 32%);
+}
+
+.luxury {
+  background-color: hsl(178, 79%, 15%);
+}
+
+.card-image {
+  display: block;
+  margin-bottom: 32px;
+}
+
+.cardtitle {
+  margin: 0 0 24px;
+  font-family: "Big Shoulders", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  color: hsl(0, 0%, 95%);
+}
+
+.cardtext {
+  margin: 0 0 40px;
+  font-size: 15px;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.cardbutton {
+  margin-top: auto;
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: 2px solid hsl(0, 0%, 95%);
+  background-color: hsl(0, 0%, 95%);
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.sedans .cardbutton {
+  color: hsl(31, 77%, 52%);
+}
+
+.suvs .cardbutton {
+  color: hsl(184, 100%, 22%);
+}
+
+.luxury .cardbutton {
+  color: hsl(179, 100%, 13%);
+}
+
+.cardbutton:hover,
+.cardbutton:focus-visible {
+  background-color: transparent;
+  color: hsl(0, 0%, 95%);
+  border-color: hsl(0, 0%, 95%);
+}
+
+.cardbutton:focus-visible {
+  outline: 2px solid hsl(0, 0%, 95%);
+  outline-offset: 3px;
+}
